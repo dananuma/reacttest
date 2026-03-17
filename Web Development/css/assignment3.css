@@ -1,0 +1,13 @@
+/* <p> */
+.container p {
+    background-color: pink;
+}
+
+.container > p {
+    background-color: red;
+}
+Result: 
+/* Paragraph 1 and 2 are RED because they are direct children of .container  */
+
+/* Paragraph 3 is pink because it is insideanother <div> so it is not a direct child  */
+/*  it matches only .container p  */

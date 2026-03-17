@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>tailwind7up</title>
+   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="font-sans">
+
+  <!-- NAVBAR -->
+  <nav class="fixed top-0 left-0 w-full bg-cyan-400 z-50">
+    <div class="flex justify-between items-center px-8 py-5">
+      <h1 class="text-4xl text-white font-bold">7UP</h1>
+
+      <div class="flex gap-8 text-white text-xl">
+        <a href="#" class="hover:underline">HOME</a>
+        <a href="#" class="hover:underline">PRODUCTS</a>
+        <a href="#" class="hover:underline">RECIPES</a>
+        <a href="#" class="hover:underline">STORES</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Spacer for fixed navbar -->
+  <div class="h-24"></div>
+
+
+  <!-- SECTION 1 -->
+  <section class="relative h-screen">
+    <img src="css/image.png" class="absolute inset-0 w-full h-full object-cover" alt="">
+
+    <div class="absolute inset-0 flex items-center">
+      <div class="ml-16 text-white">
+        <h1 class="text-5xl leading-tight mb-8 font-bold">
+          A VACATION FOR <br> YOUR TASTE BUDS
+        </h1>
+
+        <a href="#" class="border-2 border-white px-10 py-3 rounded-full text-lg hover:bg-white hover:text-black transition">
+          Learn More
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SECTION 2 -->
+  <section class="relative h-screen">
+    <img src="css/7up2.png" class="absolute inset-0 w-full h-full object-cover" alt="">
+
+    <div class="absolute inset-0 flex items-center justify-center text-center">
+      <div class="bg-green-900/80 w-2/3 md:w-1/2 rounded-full py-10 px-6 text-white">
+        <h1 class="text-3xl font-bold mb-4">RECIPES</h1>
+        <p class="mb-6">
+          Bake, shake, and stir some uptimism into your day.
+        </p>
+
+        <a href="#" class="border-2 border-white px-8 py-2 rounded-full hover:bg-white hover:text-black transition">
+          View Recipes
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SECTION 3 -->
+  <section class="relative h-screen">
+    <img src="css/sevenup.png" class="absolute inset-0 w-full h-full object-cover" alt="">
+
+    <div class="absolute inset-0 flex items-center justify-center text-center">
+      <div class="bg-green-900/80 w-2/3 md:w-1/2 rounded-full py-10 px-6 text-white">
+        <h1 class="text-3xl font-bold mb-4">STORE LOCATOR</h1>
+        <p class="mb-6">
+          Find your favorite flavors of uptimism and keep your glass half-full.
+        </p>
+
+        <a href="#" class="border-2 border-white px-8 py-2 rounded-full hover:bg-white hover:text-black transition">
+          Find Products
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-800 text-white text-sm text-center py-8 px-6">
+    <div class="flex flex-wrap justify-center gap-4 mb-4">
+      <a href="#" class="hover:underline">Private Policy</a>
+      <a href="#" class="hover:underline">CA Notice at Collection</a>
+      <a href="#" class="hover:underline">Do Not Sell or Share My Personal Information</a>
+      <a href="#" class="hover:underline">Terms of Use</a>
+      <a href="#" class="hover:underline">Accessibility</a>
+      <a href="#" class="hover:underline">Contact</a>
+      <a href="#" class="hover:underline">FAQ</a>
+      <a href="#" class="hover:underline">Careers</a>
+    </div>
+
+    <p>
+      7UP and BE UPTIMISTIC are trademark of Dr Pepper/Seven Up, Inc.
+      © 2024 Dr Pepper/Seven Up, Inc.
+    </p>
+  </footer>
+
+</body>
+</html>

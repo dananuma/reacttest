@@ -1,0 +1,273 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: aqua;
+  padding: 20px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 40px;
+  color: white;
+}
+
+.nav-items {
+  display: flex;
+  gap: 25px;
+  font-size: 25px;
+}
+
+.nav-items a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-items a:hover {
+  text-decoration: underline;
+}
+
+/* FULL SCREEN BACKGROUNDS */
+.bg {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* BACKGROUND IMAGES (ONLY 3) */
+.bg1 {
+  background-image: url("image.png");
+}
+
+.bg2 {
+  background-image: url("7up2.png");
+}
+
+.bg3 {
+  background-image: url("sevenup.png");
+}
+
+/* CTA BOXES */
+.cta {
+  padding: 20px 40px;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.cta:hover {
+  background: white;
+  color: black;
+}
+.nav-items a{
+    color: white;
+    text-decoration: none;
+}
+
+.nav-items{
+    display: flex;
+    gap: 35px;
+    font-size: 25px;
+}
+
+.nav-items a:hover{
+    text-decoration: underline;
+}
+
+.bg-image{
+    width: 100%;
+    padding-top: 2px;
+}
+.text{
+    position: absolute;
+    top: 50%;
+    border-left-width: 5%;
+    color: white;
+}
+.font{
+    font-size: 55px;
+    line-height: 74px;
+    margin-bottom: 40px;
+    margin-top: 30px;
+    font-family: sans-serif;
+}
+.border{
+    text-decoration: none;
+    color: #fff;
+    background: transparent;
+    border: 2px solid white;
+    border-radius: 30px;
+    padding: 10px 43px;
+    font-size: 20px;
+    font-family: sans-serif;
+}
+.bg-image2{
+    width: 100%;
+    margin-top: 0;
+    padding: 1px;
+}
+.image2-center{
+    position: absolute;
+    top: 160%;
+    color: white;
+    width: 100%;
+    text-align: center;
+}
+.image2-text{
+    width: 45%;
+    margin: auto;
+    background-color: rgba(10, 91, 43, 0.8);
+    border-radius: 100px;
+    padding: 10px 0 43px 0;
+}
+.recipes-text{
+    font-size: 36px;
+    font-family: sans-serif;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.recipes-caption{
+    font-family: sans-serif;
+    padding: 6px 25px;
+}
+.button-recipes{
+    background: transparent;
+    border: 2px solid white;
+    border-radius: 30px;
+    padding: 7px 36px;
+    color: white;
+    font-size: 19px;
+    text-decoration: none;
+    font-family: sans-serif;
+}
+
+.bg-image3{
+    width: 100%;
+    margin-top: -4px;
+}
+.image3-center{
+    position: absolute;
+    top: 260%;
+    color: white;
+    width: 100%;
+    text-align: center;
+}
+.image3-text{
+    width: 45%;
+    margin: auto;
+    background-color: rgba(10, 91, 43, 0.8);
+    border-radius: 100px;
+    padding: 10px 0 43px 0;
+}
+.store-text{
+    font-size: 36px;
+    font-family: sans-serif;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.store-caption{
+    font-family: sans-serif;
+    padding: 6px 25px;
+}
+.button-store{
+    background: transparent;
+    border: 2px solid white;
+    border-radius: 30px;
+    padding: 7px 36px;
+    color: white;
+    font-size: 19px;
+    text-decoration: none;
+    font-family: sans-serif;
+}
+.footer{
+    background-size: cover;
+    position: relative;
+    z-index: 100;
+    background: #3e3e3e;
+    font-family: sans-serif;
+    padding: 10px 15px 48px;
+    font-size: 12px;
+    margin-top: -4px;
+}
+.footer-items{
+    margin: 0 0 12px;
+    list-style: none;
+    text-align: center;
+    
+    
+}
+.poly{
+    color: #ffff;
+    font-family: sans-serif;
+    text-decoration: none;
+    padding: 0 13px;
+}
+.ca{
+    color: #ffff;
+    font-family: sans-serif;
+    text-decoration: none;
+    padding: 0 13px;
+}
+.do{
+    color: #ffff;
+    font-family: sans-serif;
+    text-decoration: none;
+    padding: 0 13px;
+}
+.term{
+    color: #ffff;
+    font-family: sans-serif;
+    text-decoration: none;
+    padding: 0 13px;
+}
+.acc{
+    color: #ffff;
+    font-family: sans-serif;
+    text-decoration: none;
+    padding: 0 13px;
+
+}
+.faq{
+    color: #ffff;
+    font-family: sans-serif;
+    text-decoration: none;
+    padding: 0 13px;
+}
+.con{
+    color: #ffff;
+    font-family: sans-serif;
+    text-decoration: none;
+    padding: 0 13px;
+}
+.careers{
+    color: #ffff;
+    font-family: sans-serif;
+    text-decoration: none;
+    padding: 0 13px;
+}
+.foot-caption{
+    color: #ffff;
+    font-family: sans-serif;
+    text-decoration: none;
+    padding: 15px 13px;
+}

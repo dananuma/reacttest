@@ -1,0 +1,25 @@
+.box {
+    height: 100dvh;
+    background-color: red;
+}
+/* media query */
+
+@media(min-width: 320px){
+    .box{
+        background-color: blue;
+    }
+}
+/* media query */
+
+@media(min-width: 768px){
+    .box{
+        background-color: yellow;
+    }
+}
+    /* media query */
+
+@media(min-width: 1024px){
+    .box{
+        background-color: green;
+    }
+}

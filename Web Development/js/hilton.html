@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transcorp Hilton Abuja</title>
+
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+<style>
+  .nav-item {
+    position: relative;
+    padding: 8px 12px;
+  }
+
+  .nav-item:hover {
+    background-color: #f3f4f6;
+  }
+
+  .nav-item::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 3px;
+    width: 0%;
+    background-color: #0033A0;
+    transition: width 0.3s ease;
+  }
+
+  .nav-item:hover::after {
+    width: 100%;
+  }
+</style>
+</head>
+
+<body class="bg-white text-gray-800">
+
+<!-- ================= TOP UTILITY BAR ================= -->
+<div class="border-b text-sm text-gray-600">
+  <div class="max-w-7xl mx-auto px-4 flex justify-end items-center gap-6 py-3 px-6 sm:px-6 lg:px-8">
+
+    <a href="#" class="nav-item">Language: English</a>
+    <a href="#" class="nav-item">📅 Your Stays</a>
+    <a href="#" class="nav-item">Join</a>
+    <a href="#" class="nav-item">Sign In</a>
+
+  </div>
+</div>
+
+<!-- ================= MAIN NAVIGATION ================= -->
+<div class="border-b">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+
+    <h1 class="text-3xl font-serif font-semibold text-blue-900">
+      Hilton
+    </h1>
+
+    <nav class="hidden md:flex gap-6 text-sm text-gray-700">
+      <a class="nav-item" href="#">Home</a>
+      <a class="nav-item" href="#">Rooms</a>
+      <a class="nav-item" href="#">Hotel Info</a>
+      <a class="nav-item" href="#">Offers</a>
+      <a class="nav-item" href="#">Gallery</a>
+      <a class="nav-item" href="#">Location</a>
+      <a class="nav-item" href="#">Dining</a>
+      <a class="nav-item" href="#">Events</a>
+    </nav>
+
+  </div>
+</div>
+
+<!-- ================= HOTEL TITLE + BOOKING ================= -->
+<div class="sticky top-0 z-50 bg-gray-50 border-b shadow-sm">
+  <div class="max-w-7xl mx-auto px-6 py-6 flex flex-col md:flex-row justify-between gap-6">
+
+    <div>
+      <h2 class="text-xl font-semibold text-gray-700">Transcorp Hilton Abuja</h2>
+      <p class="text-sm text-blue-700 underline cursor-pointer">
+        1 Aguiyi Ironsi Street Maitama, Abuja, 900001, Nigeria
+      </p>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-4 text-sm">
+
+      <div class="text-center">
+        <div class="text-2xl font-semibold">2</div>
+        <div class="text-gray-500">MAR MON</div>
+      </div>
+
+      <div class="text-center">
+        <div class="text-2xl font-semibold">3</div>
+        <div class="text-gray-500">MAR TUE</div>
+      </div>
+
+      <button class="border px-4 py-2 rounded">
+        1 room, 1 guest
+      </button>
+
+      <button class="border px-4 py-2 rounded">
+        Special rates
+      </button>
+
+      <button class="bg-blue-900 text-white px-5 py-2 rounded hover:bg-blue-800 transition">
+        Check Rooms & Rates
+      </button>
+
+    </div>
+
+  </div>
+</div>
+
+<!-- ================= ALERT BAR ================= -->
+<div class="bg-yellow-50 border-b">
+  <div class="max-w-7xl mx-auto px-6 py-3 text-sm flex items-center gap-2">
+    ⚠ <span class="font-medium">Temporary Dining Changes</span>
+    <a href="#" class="text-blue-700 underline">Read message</a>
+  </div>
+</div>
+
+<!-- ================= IMAGE SLIDER ================= -->
+<section class="max-w-7xl mx-auto px-6 py-10 relative">
+
+  <button onclick="scrollLeft()" class="absolute left-0 top-1/2 -translate-y-1/2 bg-white shadow p-2 z-10">‹</button>
+  <button onclick="scrollRight()" class="absolute right-0 top-1/2 -translate-y-1/2 bg-white shadow p-2 z-10">›</button>
+
+  <div id="slider" class="flex gap-4 overflow-x-auto scroll-smooth">
+
+   <!-- 12 Images -->
+    <img class="w-[400px] h-[260px] object-cover rounded" src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb">
+    <img class="w-[400px] h-[260px] object-cover rounded" src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa">
+    <img class="w-[400px] h-[260px] object-cover rounded" src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b">
+    <img class="w-[400px] h-[260px] object-cover rounded" src="https://images.unsplash.com/photo-1590490360182-c33d57733427">
+    <img class="w-[400px] h-[260px] object-cover rounded" src="https://images.unsplash.com/photo-1566073771259-6a8506099945">
+    <img class="w-[400px] h-[260px] object-cover rounded" src="https://images.unsplash.com/photo-1611892440504-42a792e24d32">
+    <img class="w-[400px] h-[260px] object-cover rounded" src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7">
+    <img class="w-[400px] h-[260px] object-cover rounded" src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461">
+    <img class="w-[400px] h-[260px] object-cover rounded" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+    <img class="w-[400px] h-[260px] object-cover rounded" src="https://images.unsplash.com/photo-1600585154526-990dced4db0d">
+    <img class="w-[400px] h-[260px] object-cover rounded" src="https://images.unsplash.com/photo-1505691938895-1758d7feb511">
+    <img class="w-[400px] h-[260px] object-cover rounded" src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267">
+
+  </div>
+</section>
+
+<!-- ================= INFO BAR ================= -->
+<section class="border-t border-b bg-white">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between text-sm text-gray-700 gap-6">
+
+    <div class="flex items-center gap-3">
+      <div class="flex gap-1">
+        <span class="w-3 h-3 bg-green-600 rounded-full"></span>
+        <span class="w-3 h-3 bg-green-600 rounded-full"></span>
+        <span class="w-3 h-3 bg-green-600 rounded-full"></span>
+        <span class="w-3 h-3 bg-green-600 rounded-full"></span>
+        <span class="w-3 h-3 bg-green-400 rounded-full"></span>
+      </div>
+
+      <span class="font-semibold">4.4 (3839)</span>
+      <a href="#" class="text-blue-700 hover:underline">Read Reviews</a>
+    </div>
+
+    <div>
+      <span class="font-medium">Call</span>
+      <a href="tel:+2348039013000" class="text-blue-700 hover:underline ml-2">
+        +234 803 901 3000
+      </a>
+    </div>
+
+    <div>
+      <span class="font-medium">Email</span>
+      <a href="mailto:hilton.abuja@hilton.com" class="text-blue-700 hover:underline ml-2">
+        hilton.abuja@hilton.com
+      </a>
+    </div>
+
+    <div>
+      <span class="font-medium">Check-in</span> 3 pm →
+      <span class="font-medium ml-3">Check-out</span> 12 pm
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= STICKY CHAT BUTTON ================= -->
+<button class="fixed bottom-6 right-6 bg-blue-900 text-white w-14 h-14 rounded-full shadow-lg flex items-center justify-center hover:bg-blue-800 transition">
+  💬
+</button>
+
+<!-- ================= SLIDER SCRIPT ================= -->
+<script>
+  const slider = document.getElementById('slider');
+
+  function scrollLeft() {
+    slider.scrollBy({ left: -400, behavior: 'smooth' });
+  }
+
+  function scrollRight() {
+    slider.scrollBy({ left: 400, behavior: 'smooth' });
+  }
+</script>
+
+<!-- ================= ABOUT + AMENITIES SECTION ================= -->
+<section class="max-w-7xl mx-auto px-6 py-16">
+
+  <div class="grid md:grid-cols-2 gap-16">
+
+    <!-- LEFT SIDE -->
+    <div>
+      <h2 class="text-3xl font-serif font-semibold mb-6">
+        An elegant stay in Abuja’s commercial district
+      </h2>
+
+      <p class="text-gray-600 leading-relaxed text-sm">
+        Set on picturesque landscaped gardens, our hotel sits at the heart of Nigeria's 
+        Federal Capital Territory and Abuja's commercial district. We're less than 
+        three kilometers from Abuja National Mosque and Millennium Park, within 20 
+        minutes of the city center. Enjoy our on-site casino, handicraft market, 
+        airline kiosks, 24-hour fitness center, and outdoor pool.
+      </p>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div>
+      <h3 class="text-2xl font-serif font-semibold mb-8">
+        Our amenities
+      </h3>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-y-8 gap-x-6 text-sm text-gray-700">
+
+        <div class="flex items-center gap-3">🚭 Non-smoking rooms</div>
+        <div class="flex items-center gap-3">🛎 Concierge</div>
+        <div class="flex items-center gap-3">💧 Spa</div>
+
+        <div class="flex items-center gap-3">🎾 Tennis</div>
+        <div class="flex items-center gap-3">🎲 Casino</div>
+        <div class="flex items-center gap-3">🏢 Executive lounge</div>
+
+        <div class="flex items-center gap-3">🍽 On-site restaurant</div>
+        <div class="flex items-center gap-3">🏊 Outdoor pool</div>
+        <div class="flex items-center gap-3">🏋 Fitness center</div>
+
+        <div class="flex items-center gap-3">🛏 Cribs</div>
+        <div class="flex items-center gap-3">🛝 Playground</div>
+        <div class="flex items-center gap-3">🛎 Room service</div>
+
+        <div class="flex items-center gap-3">💼 Business center</div>
+        <div class="flex items-center gap-3">📅 Meeting rooms</div>
+        <div class="flex items-center gap-3">🚫 Pets not allowed</div>
+
+      </div>
+
+      <!-- Button -->
+      <div class="mt-10">
+        <button class="border px-6 py-3 rounded hover:bg-gray-100 transition">
+          All Amenities
+        </button>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ROOMS AND SUITES -->
+<section class="bg-gray-50 py-16">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Title -->
+    <h2 class="text-3xl font-semibold text-center mb-12">
+      Rooms and Suites
+    </h2>
+
+    <!-- Cards -->
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <!-- Guest Rooms -->
+      <div class="bg-white rounded-xl overflow-hidden shadow hover:shadow-lg transition">
+        <img 
+          src="https://images.unsplash.com/photo-1566073771259-6a8506099945"
+          class="w-full h-64 object-cover"
+        >
+        <div class="p-4 text-lg font-medium">
+          Guest Rooms
+        </div>
+      </div>
+
+      <!-- Suites -->
+      <div class="bg-white rounded-xl overflow-hidden shadow hover:shadow-lg transition">
+        <img 
+          src="https://images.unsplash.com/photo-1590490360182-c33d57733427"
+          class="w-full h-64 object-cover"
+        >
+        <div class="p-4 text-lg font-medium">
+          Suites
+        </div>
+      </div>
+
+      <!-- Executive -->
+      <div class="bg-white rounded-xl overflow-hidden shadow hover:shadow-lg transition">
+        <img 
+          src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+          class="w-full h-64 object-cover"
+        >
+        <div class="p-4 text-lg font-medium">
+          Executive
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Explore Button -->
+    <div class="flex justify-center mt-10">
+      <button class="bg-blue-900 text-white px-8 py-3 rounded hover:bg-blue-800 transition">
+        Explore Rooms
+      </button>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Dining and Drinks Section -->
+<section class="max-w-7xl mx-auto px-6 py-16">
+  
+  <div class="grid md:grid-cols-2 gap-10 items-center">
+    
+    <!-- Image -->
+    <div>
+      <img 
+        src="https://images.unsplash.com/photo-1559339352-11d035aa65de"
+        alt="Dining Area"
+        class="rounded-xl w-full shadow-md"
+      >
+    </div>
+
+    <!-- Text Content -->
+    <div>
+      <h2 class="text-3xl font-semibold text-gray-800 mb-4">
+        Dining and drinks
+      </h2>
+
+      <p class="text-gray-600 leading-relaxed mb-6">
+        Explore our restaurants for traditional Nigerian, oriental, Mongolian,
+        and Mediterranean cuisines. Fulani Pool Bar offers barbecue, our piano
+        lounge serves light snacks, and the Pastry Shop stocks fresh baking.
+      </p>
+
+      <!-- Button -->
+      <button class="bg-blue-900 text-white px-6 py-3 rounded-md hover:bg-blue-800 transition">
+        Explore Dining
+      </button>
+    </div>
+
+  </div>
+
+</section>
+</body>
+</html

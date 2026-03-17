@@ -1,0 +1,76 @@
+/* Reset */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Sticky boundary */
+.page-wrapper {
+    height: 1500px;
+}
+
+/* Sticky navbar */
+.navbar {
+    position: sticky;
+    top: 0; /* REQUIRED */
+    background: #222;
+    color: blue;
+    padding: 15px;
+}
+
+/* Content */
+.content {
+    padding: 20px;
+}
+
+/* Parent box */
+.box {
+    position: relative; /* REQUIRED for absolute child */
+    width: 300px;
+    height: 200px;
+    background: green;
+    margin: 40px 0;
+    padding: 10px;
+}
+
+/* Absolute child */
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: crimson;
+    color: red;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+/* Fixed floating button */
+.floating-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: dodgerblue;
+    color: yellow;
+    border: none;
+    border-radius: 50%;
+    width: 55px;
+    height: 55px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.bg{
+    width: 300px;
+    height: 500px;
+    background-color: red;
+}
+    
+
+.bg1 {
+    justify-content: flex-start;
+    align-items: flex-end;
+    padding: 40px;
+    position: relative;
+    right: 300px;
+
+}
